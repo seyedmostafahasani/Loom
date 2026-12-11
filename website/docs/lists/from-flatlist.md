@@ -30,7 +30,7 @@ FlashList's `getItemType` and `estimatedItemSize` work the same as in FlashList.
 
 LoomList scrolls with its own native scroller and passes these ScrollView props to it: `onScroll`, `onScrollBeginDrag`, `onScrollEndDrag`, `onMomentumScrollBegin`, `onMomentumScrollEnd`, `scrollEventThrottle`, `scrollEnabled`, `bounces`, `overScrollMode`, `nestedScrollEnabled`, `keyboardDismissMode`, `keyboardShouldPersistTaps`, `snapToInterval`, `snapToOffsets`, `snapToAlignment`, `decelerationRate`, `pagingEnabled`, `scrollsToTop`, `contentInset` and `scrollIndicatorInsets`. The scroll events carry the content offset, content size and viewport.
 
-A scroll source (`useScrollSource`) does not follow a LoomList, because the list's scroller is not a ScrollView. For a header that reacts to the offset, use `onScroll`; it reaches JavaScript.
+A scroll source (`useScrollSource`) follows a LoomList like a ScrollView: pass it as `onScroll`, and views bound to `scroll.y` move with the list on the UI thread, with no JavaScript. `x` and `y` are the content offset, as in the scroll events. To run your own code as well, use `scroll.with(handler)`.
 
 `refreshControl` replaces `onRefresh` and `refreshing`, `columnGap` and `masonry` replace `columnWrapperStyle`, and `windowSize`, `initialNumToRender`, `maxToRenderPerBatch`, `updateCellsBatchingPeriod` and `removeClippedSubviews` have no counterpart: rows are recycled natively, so there is no window to tune.
 
