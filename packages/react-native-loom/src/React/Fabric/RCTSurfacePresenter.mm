@@ -280,8 +280,13 @@ static LoomPlatformTraits LoomIOSTraits()
     });
   };
   traits.log = LoomLog;
-  // `presentFirst`: hand the frame to the render server at once, not at the end of the run loop turn.
-  traits.presentNow = [] { [CATransaction flush]; };
+  // `presentFirst`: hand the frame to the render server at once, not at the end of the run loop turn. Synchronous
+  // events raised by this commit's layout still run JavaScript at the end of the turn, as without it.
+  traits.presentNow = [] {
+    AppleEventBeat::setDisplayInduceDeferred(true);
+    [CATransaction flush];
+    AppleEventBeat::setDisplayInduceDeferred(false);
+  };
   traits.isUIThread = [] { return pthread_main_np() != 0; };
   // std::thread's 512 KB default is too small for Yoga plus the worker's recursive tree
   // walks; the stack is at least as large as the JS thread's, which React Native doubles

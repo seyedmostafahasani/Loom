@@ -627,6 +627,20 @@
     },
     {
       "type": "patch",
+      "file": "React/Fabric/AppleEventBeat.h",
+      "area": "events",
+      "layer": "ios",
+      "baseHash": "70152f4f368b5bfb7825d4f84e995229142c0bee0fed50f881357f0cf2a518ce"
+    },
+    {
+      "type": "patch",
+      "file": "React/Fabric/AppleEventBeat.mm",
+      "area": "events",
+      "layer": "ios",
+      "baseHash": "85555624e561442a1ff968cd9909d15db4e285b1e5cf59c43bc92d8ce5ec47d2"
+    },
+    {
+      "type": "patch",
       "file": "React/Fabric/Mounting/ComponentViews/ScrollView/RCTScrollViewComponentView.mm",
       "area": "styles",
       "layer": "ios",
