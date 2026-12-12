@@ -1541,9 +1541,6 @@
     prompts "^2.4.2"
     semver "^7.5.2"
 
-"@react-native-loom/list@file:../../packages/list":
-  version "0.1.0"
-
 "@react-native/asset-utils@0.89.0-rc.4":
   version "0.89.0-rc.4"
   resolved "https://registry.yarnpkg.com/@react-native/asset-utils/-/asset-utils-0.89.0-rc.4.tgz#b1f24aac9d12f85cd6093e8204274294098fc914"
@@ -1711,11 +1708,6 @@
     "@react-native/js-polyfills" "0.89.0-rc.4"
     "@react-native/metro-babel-transformer" "0.89.0-rc.4"
     metro-config "^0.88.0"
-
-"@react-native/new-app-screen@0.89.0-rc.4":
-  version "0.89.0-rc.4"
-  resolved "https://registry.yarnpkg.com/@react-native/new-app-screen/-/new-app-screen-0.89.0-rc.4.tgz#75b90ed9d8b9227aefa9aa744cd25207fff2bdcc"
-  integrity sha512-qTkTJ5YHBseFYBYAkoU2qmljQ6lRCXFR7ghdbR0y6hpJ2xxjRI4K0WOCtrmD+lPhveTv76274KccZXfvnlUxcg==
 
 "@react-native/normalize-colors@0.89.0-rc.4":
   version "0.89.0-rc.4"

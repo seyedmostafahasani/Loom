@@ -12,8 +12,6 @@
     "doctor": "loom doctor"
   },
   "dependencies": {
-    "@react-native-loom/list": "file:../../packages/list",
-    "@react-native/new-app-screen": "0.89.0-rc.4",
     "react": "19.3.0",
     "react-native": "0.89.0-rc.4",
     "react-native-loom": "file:../../packages/react-native-loom",
