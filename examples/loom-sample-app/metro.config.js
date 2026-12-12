@@ -8,4 +8,5 @@ const { getDefaultConfig, mergeConfig } = require('@react-native/metro-config');
  */
 const config = {};
 
-module.exports = mergeConfig(getDefaultConfig(__dirname), config);
+const {withLoom} = require('react-native-loom/integration/metro'); // react-native-loom
+module.exports = withLoom(mergeConfig(getDefaultConfig(__dirname), config), __dirname);

@@ -1,9 +1,7 @@
 # Resolve react_native_pods.rb with node to allow for hoisting
-require Pod::Executable.execute_command('node', ['-p',
-  'require.resolve(
-    "react-native/scripts/react_native_pods.rb",
-    {paths: [process.argv[1]]},
-  )', __dir__]).strip
+# react-native-loom: React Native from Loom's tree (materialized on pod install)
+require File.join(File.dirname(`node --print "require.resolve('react-native-loom/package.json')"`), 'integration/ios/loom_pods')
+require File.join(Loom.react_native_path(__dir__), 'scripts/react_native_pods')
 
 platform :ios, min_ios_version_supported
 prepare_react_native_project!
@@ -18,7 +16,7 @@ target 'LoomSample' do
   config = use_native_modules!
 
   use_react_native!(
-    :path => config[:reactNativePath],
+    :path => Loom.react_native_path(__dir__),
     # An absolute path to your application root.
     :app_path => "#{Pod::Config.instance.installation_root}/.."
   )
@@ -26,7 +24,7 @@ target 'LoomSample' do
   post_install do |installer|
     react_native_post_install(
       installer,
-      config[:reactNativePath],
+      Loom.react_native_path(__dir__),
       :mac_catalyst_enabled => false,
       # :ccache_enabled => true
     )
