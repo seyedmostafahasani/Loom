@@ -42,10 +42,10 @@ See [Getting started](website/docs/start/getting-started.md) for the Android, iO
 
 ## Try it
 
-[`examples/loom-sample-app`](examples/loom-sample-app) is a new React Native app connected to Loom with `npx loom setup`, built against the packages in this repository. Its one screen shows the renderer it runs on, and its README walks through connecting your own new app step by step.
+[`examples/loom-rn-app`](examples/loom-rn-app) is a new React Native app connected to Loom with `npx loom setup`, built against the packages in this repository. Its one screen shows the renderer it runs on, and its README walks through connecting your own new app step by step.
 
 ```sh
-cd examples/loom-sample-app
+cd examples/loom-rn-app
 yarn install
 yarn android
 ```
