@@ -3,10 +3,9 @@ import {BackHandler, StatusBar, useColorScheme} from 'react-native';
 import {SafeAreaProvider} from 'react-native-safe-area-context';
 import Home, {type ScreenId} from './src/Home';
 import ListScreen from './src/screens/ListScreen';
-import ScrollScreen from './src/screens/ScrollScreen';
 import SignalsScreen from './src/screens/SignalsScreen';
 
-const screens = {signals: SignalsScreen, list: ListScreen, scroll: ScrollScreen};
+const screens = {signals: SignalsScreen, list: ListScreen};
 
 export default function App() {
   const dark = useColorScheme() === 'dark';

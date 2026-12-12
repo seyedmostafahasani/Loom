@@ -3,12 +3,11 @@ import {SafeAreaView} from 'react-native-safe-area-context';
 import {Loom} from 'react-native-loom';
 import {useTheme} from './theme';
 
-export type ScreenId = 'signals' | 'list' | 'scroll';
+export type ScreenId = 'signals' | 'list';
 
 const features: {id: ScreenId; title: string; text: string}[] = [
   {id: 'signals', title: 'Signals', text: 'State that updates one text view, without rendering the component again.'},
   {id: 'list', title: 'LoomList', text: 'A list of 10,000 rows whose scrolling runs no JavaScript.'},
-  {id: 'scroll', title: 'Scroll values', text: 'A header that fades and moves with the scroll offset, on the UI thread.'},
 ];
 
 export default function Home({onOpen}: {onOpen: (id: ScreenId) => void}) {
