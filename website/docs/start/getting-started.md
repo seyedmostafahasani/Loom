@@ -172,7 +172,7 @@ Yarn 1 needs nothing. Yarn 2 and newer (Berry) work with `node_modules` installs
 nodeLinker: node-modules
 ```
 
-`npx loom setup` (`yarn loom setup`) sets this when it finds Yarn Berry. Delete `.pnp.cjs` and `.pnp.loader.mjs`, run `yarn install`, then run setup again. In a workspace, the setting lives in the repository's root `.yarnrc.yml`.
+`npx loom setup` (`yarn loom setup`) sets this when it finds Yarn Berry. Delete `.pnp.cjs` and `.pnp.loader.mjs`, run `yarn install`, then run setup again. In a workspace, the setting lives in the repository's root `.yarnrc.yml`: setup looks for `.yarnrc.yml` from the app up to the first folder that holds `yarn.lock` or `.git`, and never in your home folder or above it.
 
 ## Optional features
 
