@@ -1342,11 +1342,13 @@ void LoomRenderer::refreshRoleFlags(Node& node) {
   // view, framed around its children as Fabric lays it out (gesture-handler's detector).
   node.roleContentsBox = false;
   node.roleRootNodeKind = false;
+  bool compatLeaf = false;
   if (const auto* compat = node.compatNode(); compat != nullptr) {
     // Fabric mounts a component by its own ShadowNode's traits (sliceChildShadowNodeViewPairs),
     // which a hand-written ShadowNode may set from its props.
     const auto traits = compat->shadowNode().getTraits();
     node.roleRootNodeKind = traits.check(ShadowNodeTraits::Trait::RootNodeKind);
+    compatLeaf = traits.check(ShadowNodeTraits::Trait::LeafYogaNode);
     if (traits.check(ShadowNodeTraits::Trait::ForceFlattenView) ||
         !traits.check(ShadowNodeTraits::Trait::FormsView)) {
       node.roleIsLayoutOnlyView = true;
@@ -1365,6 +1367,15 @@ void LoomRenderer::refreshRoleFlags(Node& node) {
       } else {
         node.roleIsLayoutOnlyView = true;
       }
+    }
+  }
+  if (compatLeaf != node.roleCompatLeaf) {
+    node.roleCompatLeaf = compatLeaf;
+    node.childrenDirty = true;
+    if (compatLeaf) {
+      compatLeafHosts_.insert(node.tag);
+    } else {
+      compatLeafHosts_.erase(node.tag);
     }
   }
   const auto previousZIndex = node.roleZIndex;
