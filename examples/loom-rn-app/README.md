@@ -1,4 +1,4 @@
-# Loom sample app
+# Loom React Native app
 
 A new React Native app connected to Loom the way [Getting started](../../website/docs/start/getting-started.md) describes, with Yarn. Its one screen shows the renderer it runs on. The steps below connect your own new app the same way.
 
@@ -52,7 +52,7 @@ yarn start --reset-cache
 yarn android   # or yarn ios
 ```
 
-In the app, `Loom.renderer` and `Loom.jsRenderer` from `react-native-loom` read `'loom'`, as this sample's screen shows.
+In the app, `Loom.renderer` and `Loom.jsRenderer` from `react-native-loom` read `'loom'`, as this app's screen shows.
 
 Expo apps, Jest, optional features (lists, paint, transitions, startup snapshots) and monorepos have their own sections in [Getting started](../../website/docs/start/getting-started.md).
 
@@ -61,8 +61,8 @@ Expo apps, Jest, optional features (lists, paint, transitions, startup snapshots
 The same steps, with three differences for this repository:
 
 ```sh
-npx @react-native-community/cli@latest init LoomSample --version 0.89.0-rc.4 --pm yarn
-cd LoomSample
+npx @react-native-community/cli@latest init LoomSample --directory loom-rn-app --package-name com.loomsample --version 0.89.0-rc.4 --pm yarn
+cd loom-rn-app
 yarn add react-native-loom@file:../../packages/react-native-loom
 npx loom setup --skip-pods
 ```
