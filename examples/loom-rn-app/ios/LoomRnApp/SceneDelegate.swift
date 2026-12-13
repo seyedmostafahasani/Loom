@@ -30,7 +30,7 @@ class SceneDelegate: RCTDefaultReactNativeFactoryDelegate, UIWindowSceneDelegate
     #endif
     
     reactNativeFactory?.startReactNative(
-      withModuleName: "LoomSample",
+      withModuleName: "LoomRnApp",
       in: window,
       connectionOptions: connectionOptions
     )

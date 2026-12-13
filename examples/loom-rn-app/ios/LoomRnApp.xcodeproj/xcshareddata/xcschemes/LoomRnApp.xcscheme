@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "LoomSample.app"
-               BlueprintName = "LoomSample"
-               ReferencedContainer = "container:LoomSample.xcodeproj">
+               BuildableName = "LoomRnApp.app"
+               BlueprintName = "LoomRnApp"
+               ReferencedContainer = "container:LoomRnApp.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "LoomSampleTests.xctest"
-               BlueprintName = "LoomSampleTests"
-               ReferencedContainer = "container:LoomSample.xcodeproj">
+               BuildableName = "LoomRnAppTests.xctest"
+               BlueprintName = "LoomRnAppTests"
+               ReferencedContainer = "container:LoomRnApp.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "LoomSample.app"
-            BlueprintName = "LoomSample"
-            ReferencedContainer = "container:LoomSample.xcodeproj">
+            BuildableName = "LoomRnApp.app"
+            BlueprintName = "LoomRnApp"
+            ReferencedContainer = "container:LoomRnApp.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "LoomSample.app"
-            BlueprintName = "LoomSample"
-            ReferencedContainer = "container:LoomSample.xcodeproj">
+            BuildableName = "LoomRnApp.app"
+            BlueprintName = "LoomRnApp"
+            ReferencedContainer = "container:LoomRnApp.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

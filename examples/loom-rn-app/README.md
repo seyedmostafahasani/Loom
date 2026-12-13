@@ -13,12 +13,12 @@ A new React Native app connected to Loom the way [Getting started](../../website
 **1. Create the app** on a React Native minor that has a Loom line, and add that line:
 
 ```sh
-npx @react-native-community/cli@latest init MyApp --version 0.89 --pm yarn
+npx @react-native-community/cli@latest init MyApp --version 0.89.0 --pm yarn
 cd MyApp
 yarn add react-native-loom@0.89
 ```
 
-Use the same minor in both commands. Without `--version`, `init` takes the newest React Native, which can be a minor Loom does not support yet; `react-native-loom@latest` would then be the previous line, and the install fails on the version check.
+Use the same minor in both commands: `init` takes a full version, `react-native-loom@0.89` the line. Without `--version`, `init` takes the newest React Native, which can be a minor Loom does not support yet; `react-native-loom@latest` would then be the previous line, and the install fails on the version check.
 
 **2. Install CocoaPods** for iOS. A new app has none yet, and `loom setup` runs `pod install` through this one:
 
@@ -61,7 +61,7 @@ Expo apps, Jest, optional features (lists, paint, transitions, startup snapshots
 The same steps, with three differences for this repository:
 
 ```sh
-npx @react-native-community/cli@latest init LoomSample --directory loom-rn-app --package-name com.loomsample --version 0.89.0-rc.4 --pm yarn
+npx @react-native-community/cli@latest init LoomRnApp --directory loom-rn-app --package-name com.loomrnapp --version 0.89.0 --pm yarn
 cd loom-rn-app
 yarn add react-native-loom@file:../../packages/react-native-loom
 npx loom setup --skip-pods

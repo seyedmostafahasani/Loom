@@ -19,7 +19,7 @@ export default function App() {
     <SafeAreaProvider>
       <StatusBar barStyle={dark ? 'light-content' : 'dark-content'} />
       <SafeAreaView style={[styles.root, {backgroundColor: theme.background}]}>
-        <Text style={[styles.title, {color: theme.text}]}>Loom sample</Text>
+        <Text style={[styles.title, {color: theme.text}]}>LoomRnApp</Text>
         <View style={[styles.card, {backgroundColor: theme.card, borderColor: theme.border}]}>
           <View style={styles.status}>
             <View style={[styles.dot, {backgroundColor: on ? '#2fb380' : '#e0a030'}]} />
