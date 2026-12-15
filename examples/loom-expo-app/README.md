@@ -89,7 +89,6 @@ npx expo install react-native-safe-area-context
 - `react-native-loom` comes from `packages/react-native-loom`, so the app runs the Loom in this checkout instead of the one on npm.
 - `app.json` sets `ios.bundleIdentifier` and `android.package`, so prebuild runs without asking for them.
 - `react-native-safe-area-context` is for the screen's layout, not for Loom.
-- SDK 59 ships React Native 0.89.0. Loom validates this release line against `0.89.0-rc.4`, so materializing prints a warning that 0.89.0 is not verified yet, and continues because none of the files Loom replaces changed.
 
 `.yarnrc.yml` sets `nodeLinker: node-modules`, which Yarn 2 and newer need and Yarn 1 ignores.
 
